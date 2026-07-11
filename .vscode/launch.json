@@ -1,0 +1,38 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "brick_breaker_flutter",
+            "cwd": "${workspaceFolder}/brick_breaker_flutter",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart"
+        },
+        {
+            "name": "brick_breaker_server",
+            "cwd": "${workspaceFolder}/brick_breaker_server",
+            "request": "launch",
+            "type": "dart",
+            "preLaunchTask": "docker_compose_up",
+            "program": "bin/main.dart",
+            "env": {
+                "SERVERPOD_PASSWORD_database": "hBXgnjCOBVPgrty7IdaKJXQ3L5O-L6lD"
+            },
+            "args": [
+                "--apply-migrations"
+            ]
+        }
+    ],
+    "compounds": [
+        {
+            "name": "brick_breaker (full stack)",
+            "configurations": [
+                "brick_breaker_server",
+                "brick_breaker_flutter"
+            ],
+            "presentation": {
+                "order": 1
+            }
+        }
+    ]
+}

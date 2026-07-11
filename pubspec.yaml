@@ -1,0 +1,11 @@
+name: _
+publish_to: none
+
+environment:
+  sdk: '^3.8.0'
+
+workspace:
+  - brick_breaker_client
+  - brick_breaker_server
+  - brick_breaker_flutter
+
